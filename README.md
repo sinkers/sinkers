@@ -5,11 +5,11 @@ One person running many software projects with AI coding agents, and writing up 
 **Latest from the devlog**
 
 <!-- devlog:start -->
+- [Yard layouts that know what connects to what: 50 MW of GB300 plant from an ontology](https://sinkers.github.io/devlog/2026/12/03/site-placement-ontology/) · 2026-12-03 · sd-dc
+- [Nine agent sessions in tmux on one old server, iOS builds on a Mac mini](https://sinkers.github.io/devlog/2026/12/03/agents-on-nas01/) · 2026-12-03 · home-lab
 - [usbnet: flashing an ESP32 and an Uno on a Raspberry Pi from a Mac](https://sinkers.github.io/devlog/2026/11/28/usbnet/) · 2026-11-28 · usbnet
 - [TeamAICoder: 11 merged PRs and a notarised 0.1.0 build](https://sinkers.github.io/devlog/2026/11/10/teamai-desktop/) · 2026-11-10 · teamaicoder
 - [Mapping a 12-way boat harness before cutting it](https://sinkers.github.io/devlog/2026/11/08/boat-panel/) · 2026-11-08 · beneteau-f45-display
-- [Agents that use no RAM while they wait](https://sinkers.github.io/devlog/2026/11/05/agents-no-ram/) · 2026-11-05 · agent-core
-- [SLDs and P&IDs generated from an IndustroML model](https://sinkers.github.io/devlog/2026/10/15/drawings/) · 2026-10-15 · industroml
 <!-- devlog:end -->
 
 [All articles →](https://sinkers.github.io/devlog/articles/) · [RSS](https://sinkers.github.io/devlog/feed.xml)
